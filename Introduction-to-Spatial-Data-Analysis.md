@@ -1,0 +1,1 @@
+Review [this information from Stanford](https://datascience.stanford.edu/news/introduction-spatial-data-analysis) for a quick introduction to spatial data analysis if you've never worked in geography before, or worked with GIS software.
